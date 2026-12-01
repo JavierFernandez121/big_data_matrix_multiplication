@@ -1,4 +1,5 @@
-   numpy
-   pandas
-   matplotlib
-   psutil
+numpy
+pandas
+matplotlib
+psutil
+dask[distributed]

@@ -1,0 +1,4 @@
+version,n,workers,grid,time_s,iqr_pct,runs,speedup,efficiency,scatter_s,compute_s,collect_s,task_compute_s,task_transfer_s,transfer_mb,setup_s,worker_peak_mb_max,worker_peak_mb_sum,client_peak_mb,max_rel_err
+distributed,2000,4,2,2.4785,71.5397,5,3.6707,0.9177,0.1809,2.1027,0.1079,8.0004,0.166,64.0,3.017,113.57,453.78,349.5,0.0
+distributed,2000,4,4,3.163,0.9647,5,2.8763,0.7191,0.272,2.6838,0.1433,10.315,0.8904,96.0,1.486,123.22,489.35,350.19,0.0
+distributed,2000,4,8,3.452,7.4256,5,2.6355,0.6589,0.4284,2.7706,0.1852,10.4276,1.3071,120.0,3.011,138.51,541.0,356.15,0.0

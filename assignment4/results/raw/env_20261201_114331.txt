@@ -1,0 +1,22 @@
+date: 2026-12-01T11:43:31
+os: Windows-11-10.0.26200-SP0
+cpu: 13th Gen Intel(R) Core(TM) i5-1335U
+cpu_cores_physical: 10
+cpu_cores_logical: 12
+ram_gb: 16.8
+python: 3.12.3
+numpy: 2.2.6
+dask: 2026.11.0
+distributed: 2026.11.0
+gcc: gcc (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r1) 16.2.0
+c_flags: -O2 -fopenmp -shared
+kernel_block_size: 64
+cluster: dask LocalCluster on this machine, processes=True, threads_per_worker=1
+network: workers talk over TCP on localhost (no physical network)
+sizes: [1000, 2000, 3000]
+workers_and_threads: [1, 2, 4, 6, 8]
+grid: 4
+grid_sweep: [2, 4, 8] at n=2000, workers=4
+warmup_runs: 1
+measured_runs: 5
+budget_per_multiplication_s: 120.0

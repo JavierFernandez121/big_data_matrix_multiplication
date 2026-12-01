@@ -15,3 +15,5 @@ assignment*/data/*.txt
 .DS_Store
 .vscode/
 .idea/
+*.dll
+*.so
